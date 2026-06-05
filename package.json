@@ -1,0 +1,9 @@
+{
+  "name": "ollama-smoke",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "node scripts/smoke.js"
+  }
+}
